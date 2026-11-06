@@ -4,6 +4,23 @@ Rust kit ecosystem for production services: built to one [gate matrix](https://g
 
 The products and most crates run in production for my own businesses; [estate-integration](https://github.com/WyattAu/estate-integration) is the CI proof that the crates they are built from compose and pass the same gates daily.
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&random=false&width=560&lines=Systems+programmer+%2F+Rust;45-site+educational+platform;56%2B+crates+on+crates.io;Compilers%2C+CRDTs%2C+search)](https://github.com/WyattAu)
+
+[![GitHub followers](https://img.shields.io/github/followers/WyattAu?label=Followers&style=for-the-badge&color=58A6FF)](https://github.com/WyattAu?tab=followers)
+[![Total Stars](https://img.shields.io/github/stars/WyattAu?label=Stars&style=for-the-badge&color=3FB950&affiliations=OWNER)](https://github.com/WyattAu?tab=repositories)
+[![Crates.io](https://img.shields.io/crates/p/WyattAu?style=for-the-badge)](https://crates.io/users/WyattAu)
+[![Profile views](https://komarev.com/ghpvc/?username=WyattAu&style=for-the-badge&color=blueviolet)](https://github.com/WyattAu)
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=WyattAu&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=58A6FF&icon_color=3FB950&text_color=c9d1d9" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WyattAu&layout=compact&hide_border=true&langs_count=10&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9" alt="Top languages" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=WyattAu&theme=github-dark&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies" width="70%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=WyattAu&bg_color=0d1117&color=c9d1d9&line=58A6FF&point=3FB950&hide_border=true" alt="Activity graph" width="95%" />
+
+</div>
+
 The index below is complete. Every public repository appears exactly once under exactly one heading; every entry links to its repository, and each description is that repository's own metadata. Private repositories are listed by name only. Counts per heading are stated so completeness is checkable at a glance.
 
 ## Products (6 repositories)
