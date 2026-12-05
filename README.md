@@ -6,11 +6,11 @@ The products and most crates run in production for my own businesses; [estate-in
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&random=false&width=560&lines=Systems+programmer+%2F+Rust;45-site+educational+platform;56%2B+crates+on+crates.io;Compilers%2C+CRDTs%2C+search)](https://github.com/WyattAu)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&random=false&width=560&lines=Systems+programmer+%2F+Rust;45-site+educational+platform;270%2B+crates+on+crates.io;Compilers%2C+CRDTs%2C+search)](https://github.com/WyattAu)
 
 [![GitHub followers](https://img.shields.io/github/followers/WyattAu?label=Followers&style=for-the-badge&color=58A6FF)](https://github.com/WyattAu?tab=followers)
 [![Total Stars](https://img.shields.io/github/stars/WyattAu?label=Stars&style=for-the-badge&color=3FB950&affiliations=OWNER)](https://github.com/WyattAu?tab=repositories)
-[![Crates.io](https://img.shields.io/crates/p/WyattAu?style=for-the-badge)](https://crates.io/users/WyattAu)
+[![Crates.io](https://img.shields.io/static/v1?label=crates.io&message=270%2B%20crates&color=3FB950&style=for-the-badge)](https://crates.io/users/WyattAu)
 [![Profile views](https://komarev.com/ghpvc/?username=WyattAu&style=for-the-badge&color=blueviolet)](https://github.com/WyattAu)
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=WyattAu&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=58A6FF&icon_color=3FB950&text_color=c9d1d9" alt="GitHub stats" />
@@ -21,7 +21,7 @@ The products and most crates run in production for my own businesses; [estate-in
 
 </div>
 
-The index below is complete. Every public repository appears exactly once under exactly one heading; every entry links to its repository, and each description is that repository's own metadata. Private repositories are listed by name only. Counts per heading are stated so completeness is checkable at a glance.
+The index below is a snapshot synced from the GitHub repository listing on 2026-10-23; 76 public repositories added since (including text-kit, test-kit, math-kit, and the standards repos) are pending the next sync. Every entry links to its repository, and each description is that repository's own metadata. Private repositories are listed by name only. Counts per heading are stated so the snapshot is checkable at a glance.
 
 ## Products (6 repositories)
 
@@ -46,10 +46,10 @@ The index below is complete. Every public repository appears exactly once under 
 - [envstack](https://github.com/WyattAu/envstack) ([crate](https://crates.io/crates/envstack)): Layered configuration for Rust: environment variables, TOML files, and CLI args with type-safe extraction and validation.
 - [config-kit](https://github.com/WyattAu/config-kit) ([crate](https://crates.io/crates/config-kit)): Layered typed configuration for Rust: file → env → overrides with unknown-field denial, secret redaction, and hot reload.
 - [fetch-kit](https://github.com/WyattAu/fetch-kit) ([crate](https://crates.io/crates/fetch-kit)): Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and typed JSON helpers built on reqwest, with a native middleware stack that mirrors the reqwest-middleware shape.
-- [ratelimit](https://github.com/WyattAu/ratelimit): Rate limiting for Rust: GCRA (Generic Cell Rate Algorithm) with pluggable.
+- [ratelimit](https://github.com/WyattAu/ratelimit): Rate limiting for Rust: GCRA (Generic Cell Rate Algorithm) with pluggable backends (in-memory, Redis).
 - [idempotency-kit](https://github.com/WyattAu/idempotency-kit) ([crate](https://crates.io/crates/idempotency-kit)): Idempotency keys for Rust: scoped BLAKE3 key derivation, TTL claims with response replay, pluggable memory/redis stores.
 - [outbox-kit](https://github.com/WyattAu/outbox-kit) ([crate](https://crates.io/crates/outbox-kit)): Transactional outbox for Rust: durable event envelopes, at-least-once dispatch with breaker-aware backoff, replay after restart.
-- [webhookkit](https://github.com/WyattAu/webhookkit) ([crate](https://crates.io/crates/webhookkit)): Verify webhook signatures in Rust: with a nostd-compatible core.
+- [webhookkit](https://github.com/WyattAu/webhookkit) ([crate](https://crates.io/crates/webhookkit)): Verify webhook signatures in Rust with a no_std-compatible core.
 - [ws-kit](https://github.com/WyattAu/ws-kit) ([crate](https://crates.io/crates/ws-kit)): Generic authenticated typed WebSocket: BroadcastHub, RoomManager, heartbeat.
 - [uds-kit](https://github.com/WyattAu/uds-kit) ([crate](https://crates.io/crates/uds-kit)): Timeout-aware Unix domain socket connect/read/write helpers for Tokio: transport-only, protocol-agnostic.
 - [eventbus](https://github.com/WyattAu/eventbus): Async event bus for Rust: typed pub/sub with optional persistence, replay, and wildcard subscriptions.
@@ -109,7 +109,7 @@ The index below is complete. Every public repository appears exactly once under 
 - [testkit](https://github.com/WyattAu/testkit): Shared test utilities for Rust: test databases, HTTP servers, auth helpers, and assertions.
 - [kit-conformance](https://github.com/WyattAu/kit-conformance): Shared conformance harness for the WyattAu Rust kit ecosystem.
 - [graceful](https://github.com/WyattAu/graceful): Graceful shutdown for Rust services: signal handling, connection draining, and RAII cleanup guards.
-- [breaker](https://github.com/WyattAu/breaker) ([crate](https://crates.io/crates/breaker)): Async circuit breaker for Rust: sliding-window failure-rate tripping,.
+- [breaker](https://github.com/WyattAu/breaker) ([crate](https://crates.io/crates/breaker)): Async circuit breaker for Rust: sliding-window failure-rate tripping, half-open probe permits, backoff strategies, typed errors, and a Tower layer.
 - [pid-manager](https://github.com/WyattAu/pid-manager) ([crate](https://crates.io/crates/pid-manager)): PID file management with RAII cleanup and process liveness checks.
 - [mcp-doctor](https://github.com/WyattAu/mcp-doctor): Audit an OpenCode MCP fleet: config, backends, credential entitlement, and real MCP handshakes.
 - [flag-kit](https://github.com/WyattAu/flag-kit) ([crate](https://crates.io/crates/flag-kit)): Feature flags: FlagSet rollout, targeting, audit, OTel.
@@ -147,7 +147,7 @@ The index below is complete. Every public repository appears exactly once under 
 - [cuesheet-core](https://github.com/WyattAu/cuesheet-core): CDRWIN cue sheet reader and writer: tracks, indices, MM:SS:FF at 75 fps, CD-TEXT, no_std.
 - [font-parse](https://github.com/WyattAu/font-parse) ([crate](https://crates.io/crates/font-parse)): SFNT/OTF/TrueType/WOFF/WOFF2 binary font parser: offset tables, character maps, glyph outlines, variable fonts.
 - [font-model](https://github.com/WyattAu/font-model) ([crate](https://crates.io/crates/font-model)): Typed owned editable font model: glyph outlines, cmap formats 4 and 12, metrics, validation, subsetting.
-- [font-shape](https://github.com/WyattAu/font-shape) ([crate](https://crates.io/crates/font-shape)): Glyph rasterization and text measurement: scanline fill, stroke expansion,.
+- [font-shape](https://github.com/WyattAu/font-shape) ([crate](https://crates.io/crates/font-shape)): Glyph rasterization and text measurement: scanline fill, stroke expansion, advance/kerning layout, and bidirectional reordering.
 - [font-conformance](https://github.com/WyattAu/font-conformance): Independent differential oracle for the estate text stack: font-parse vs fontations, font-shape vs the rival rasterizers, Err-not-panic over a hostile corpus.
 - [sheet-core](https://github.com/WyattAu/sheet-core) ([crate](https://crates.io/crates/sheet-core)): Spreadsheet data model: sparse cells, dependency DAG, topological order, formula reference extraction.
 - [sheet-engine](https://github.com/WyattAu/sheet-engine) ([crate](https://crates.io/crates/sheet-engine)): Spreadsheet calculation engine: dependency-driven incremental recalculation, Excel-compatible semantics, volatile function tracking.
@@ -219,7 +219,7 @@ The index below is complete. Every public repository appears exactly once under 
 - [latent-oracle](https://github.com/WyattAu/latent-oracle): Searchless neural chess research engine: strictly 0-ply policy with symbolic invariants.
 - [latent-oracle-data](https://github.com/WyattAu/latent-oracle-data): Data pipeline for latent-oracle: Lichess PGN to shards to Stockfish labels.
 - [ironclaw](https://github.com/WyattAu/ironclaw): Fork of nearai/ironclaw: WyattAu staging with validkit adoption and clippy fixes.
-- [morph](https://github.com/WyattAu/morph): The specification for a agentic programming language.
+- [morph](https://github.com/WyattAu/morph): The specification for an agentic programming language.
 - [contact-miner](https://github.com/WyattAu/contact-miner) ([crate](https://crates.io/crates/contact-miner)): Multi-engine web contact discovery: emails, phones, WhatsApp/Telegram/Signal handles from public pages.
 - [trendkit](https://github.com/WyattAu/trendkit) ([crate](https://crates.io/crates/trendkit)): Dev-trend crawler in Rust: GitHub/HN/crates.io snapshots, velocity scoring, personal relevance, Telegram digest.
 - [comfyui-kit](https://github.com/WyattAu/comfyui-kit) ([crate](https://crates.io/crates/comfyui-kit)): Typed Rust client for the ComfyUI HTTP API: queue workflows, track history, fetch generations.
@@ -291,7 +291,7 @@ The index below is complete. Every public repository appears exactly once under 
 
 ## Personal and private (9 repositories)
 
-- [uofg_r_mono](https://github.com/WyattAu/uofg_r_mono): An R monorepo template: multiple R packages live in one repository, sharing a single.
+- [uofg_r_mono](https://github.com/WyattAu/uofg_r_mono): An R monorepo template: multiple R packages live in one repository, sharing a single renv lockfile, CI pipeline, and build script.
 - Private: `wyatt-cv`, `coa`, `uofg_sml_soc_docs`, `phys-maths-gypt-notes`, `FlutterSSG`, `homebite_docs`, `pediment-pro`, `peptide-web`.
 
 ## License
@@ -300,4 +300,4 @@ Individual projects are licensed under MIT, Apache-2.0, or AGPL-3.0 as specified
 
 ## Provenance of this document
 
-Generated on 2026-10-23 from the GitHub repository listing (214 public non-fork repositories via the API plus 14 private repositories named from account metadata), with per-repository descriptions taken verbatim from each repository's own metadata, em dash characters removed, and headings annotated with per-heading counts so completeness is checkable by inspection.
+Generated on 2026-10-23 from the GitHub repository listing (214 public non-fork repositories via the API plus 14 private repositories named from account metadata), with per-repository descriptions taken verbatim from each repository's own metadata, em dash characters removed, and headings annotated with per-heading counts so completeness is checkable by inspection. Audited 2026-12-05: 281 public non-fork repositories live, 76 added since generation and pending the next sync; em-dash and emoji sweep clean; every crates.io link resolves via the crates.io API.
